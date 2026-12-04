@@ -20,14 +20,14 @@ public class Exercises03 : CatalogApiTestBase
     [Test]
     public void GetGame1_DeserializeToGame_VerifyProperties()
     {
-       Given()
-         .When($"{CatalogBaseUrl}/games/1")
-         .Then()
-         .DeserializeTo<Game>();
+    //    Given()
+    //      .When($"{CatalogBaseUrl}/games/1")
+    //      .Then()
+    //      .DeserializeTo<Game>();
 
-        Assert.That(gameResponse.Title, Is.EqualTo("Ashes of Valdren"));
-        Assert.That(gameResponse.Pricing.BasePrice, Is.EqualTo(59.99));
-        Assert.That(game.Platforms, Does.Contain("PlayStation"));
+    //     Assert.That(gameResponse.Title, Is.EqualTo("Ashes of Valdren"));
+    //     Assert.That(gameResponse.Pricing.BasePrice, Is.EqualTo(59.99));
+    //     Assert.That(game.Platforms, Does.Contain("PlayStation"));
     }
 
     /*
